@@ -70,10 +70,11 @@ body {
   letter-spacing: -2px;
   margin-bottom: 20px;
   text-transform: uppercase;
+  color: aqua;
 }
 
 .sub-header-pink {
-  color: #c4789b;
+  color: pink;
   font-weight: bold;
   letter-spacing: 4px;
   font-size: 14px;
